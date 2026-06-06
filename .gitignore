@@ -1,0 +1,37 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Claude local settings
+.claude/settings.local.json
+
+# Secrets and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Dependencies/build outputs
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+target/
